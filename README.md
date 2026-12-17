@@ -139,5 +139,5 @@ The client provided design mockups. I translated those into a working full-stack
 
 ## Related Projects
 
-- **[PowerCompass Pro](https://github.com/AbhayParasharhere/powercompass-case-study)** — Multi-tenant SaaS CRM built at Charvar Networks (Next.js + Supabase), 300+ users, 95% satisfaction
+- **[PowerCompass Pro](https://github.com/AbhayParasharhere/powercompass-case-study)**: multi-tenant CRM (Next.js + Supabase), in beta with real users
 - **[Poster Maker](https://github.com/AbhayParasharhere/Poster-maker-frontend)** — Interactive poster creation tool, same client stack (Next.js + DRF)
